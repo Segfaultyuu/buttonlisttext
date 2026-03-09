@@ -1,0 +1,96 @@
+/* ============================================
+   Design Tokens — Color System
+   Source: Figma Component Library
+   ============================================ */
+
+:root {
+  /* ── Blue / Brand ── */
+  --blue-1: #01004d;
+  --blue-2: #010082;
+  --blue-3: #2f5ad2;
+  --blue-4: #0a36c7;
+  --blue-5: #0051ff;
+  --blue-6: #b5cbf4;
+  --blue-7: #e8f1ff;
+
+  /* ── Dark theme ── */
+  --dark-text-primary: #ffffff;
+  --dark-text-secondary: #c2c7d0;
+  --dark-text-tertiary: #7a8699;
+  --dark-text-mid-quaternary: #515867;
+  --dark-text-quaternary: #272b34;
+  --dark-text-reverse: #282d34;
+
+  --dark-fill-1: #121212;
+  --dark-fill-2: #1d1d21;
+  --dark-fill-3: #26262b;
+  --dark-fill-4: #2d2d33;
+  --dark-fill-5: #34343b;
+  --dark-fill-brand-bg: #031f45;
+
+  --dark-border: #2d3033;
+  --dark-divider: #1f2124;
+
+  /* ── Light theme ── */
+  --light-text-primary: #282d34;
+  --light-text-secondary: #7a8699;
+  --light-text-tertiary: #c2c7d0;
+  --light-text-mid-quaternary: #d4d6db;
+  --light-text-quaternary: #e7e8eb;
+  --light-text-reverse: #ffffff;
+
+  --light-fill-1: #ffffff;
+  --light-fill-2: #f9f9f9;
+  --light-fill-3: #f4f5f6;
+  --light-fill-4: #e5e7eb;
+  --light-fill-5: #d7d9de;
+  --light-fill-brand-bg: #e8f1ff;
+
+  --light-border: #e8e9ea;
+  --light-divider: #f4f5f6;
+
+  /* ── Semantic (defaults to dark) ── */
+  --color-brand: var(--blue-5);
+  --color-brand-hover: var(--blue-4);
+  --color-brand-active: var(--blue-3);
+  --color-brand-bg: var(--dark-fill-brand-bg);
+
+  --color-text-primary: var(--dark-text-primary);
+  --color-text-secondary: var(--dark-text-secondary);
+  --color-text-tertiary: var(--dark-text-tertiary);
+  --color-text-disabled: var(--dark-text-mid-quaternary);
+  --color-text-reverse: var(--dark-text-reverse);
+
+  --color-surface-1: var(--dark-fill-1);
+  --color-surface-2: var(--dark-fill-2);
+  --color-surface-3: var(--dark-fill-3);
+  --color-surface-4: var(--dark-fill-4);
+  --color-surface-5: var(--dark-fill-5);
+
+  --color-border: var(--dark-border);
+  --color-divider: var(--dark-divider);
+  --color-disabled-surface: var(--dark-fill-3);
+}
+
+[data-theme="light"] {
+  --color-brand: var(--blue-5);
+  --color-brand-hover: var(--blue-4);
+  --color-brand-active: var(--blue-3);
+  --color-brand-bg: var(--light-fill-brand-bg);
+
+  --color-text-primary: var(--light-text-primary);
+  --color-text-secondary: var(--light-text-secondary);
+  --color-text-tertiary: var(--light-text-tertiary);
+  --color-text-disabled: var(--light-text-tertiary);
+  --color-text-reverse: var(--light-text-reverse);
+
+  --color-surface-1: var(--light-fill-1);
+  --color-surface-2: var(--light-fill-2);
+  --color-surface-3: var(--light-fill-3);
+  --color-surface-4: var(--light-fill-4);
+  --color-surface-5: var(--light-fill-5);
+
+  --color-border: var(--light-border);
+  --color-divider: var(--light-divider);
+  --color-disabled-surface: var(--light-fill-4);
+}
